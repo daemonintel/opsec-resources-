@@ -1,4 +1,4 @@
-### OPSEC Resources
+# OPSEC Resources
 
 Repositório criado com o objetivo de compartilhar navegadores, extensões, sistemas operacionais e recursos voltados para privacidade, anonimato, segurança e OPSEC.
 
