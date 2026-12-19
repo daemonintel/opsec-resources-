@@ -44,7 +44,7 @@ Chrome não é ideal para privacidade e OPSEC. Apesar de possuir algumas extens�
 - [LibreWolf](https://librewolf.net/) — Firefox hardenizado, sem telemetria e com limpeza automática de dados.
 - [Mullvad Browser](https://mullvad.net/browser/) — forte foco em anti-fingerprinting, semelhante ao Tor Browser, mas mais utilizável no dia a dia.
 - [Tor Browser](https://www.torproject.org/download/) — roteamento via rede Tor, com isolamento de sessão e anonimato elevado.
-- [](https://dolphin-anty.com/) - navegador antidetecção baseado no Chromium voltado para gerenciar várias contas em ambientes isolados.
+- [Dolphin Anty](https://dolphin-anty.com/) - navegador antidetecção baseado no Chromium voltado para gerenciar várias contas em ambientes isolados.
 
 ---
 
